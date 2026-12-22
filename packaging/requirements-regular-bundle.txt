@@ -2,8 +2,8 @@ parso==0.5.*
 jedi==0.15.*
 pyserial==3.4.*
 pylint==2.4.*
-docutils==0.15.*
+docutils==0.23.*
 mypy==0.761
 asttokens==2.0.*
 Send2Trash==1.5.*
-esptool==2.8
+esptool==4.7.dev1
